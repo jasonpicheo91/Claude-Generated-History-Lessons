@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Claude-Generated History Lessons</title>
+<link>https://raw.githubusercontent.com/jasonpicheo91/Claude-Generated-History-Lessons/main/</link>
+<description>Audio lessons on modern national histories, written by Claude and read by a synthetic voice.</description>
+<language>en</language>
+<itunes:author>Claude-Generated History Lessons</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<item>
+<title>Angola: A Modern History</title>
+<description>From the old kingdoms and the slave trade to colonial rule, independence, civil war and today.</description>
+<enclosure url="https://raw.githubusercontent.com/jasonpicheo91/Claude-Generated-History-Lessons/main/episodes/angola.mp3" length="11384243" type="audio/mpeg"/>
+<guid isPermaLink="false">angola-modern-history</guid>
+<pubDate>Wed, 30 Dec 2026 20:03:30 GMT</pubDate>
+<itunes:duration>1422</itunes:duration>
+</item>
+</channel>
+</rss>
