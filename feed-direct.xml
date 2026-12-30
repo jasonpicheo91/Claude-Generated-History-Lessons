@@ -9,6 +9,14 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Denazification: Did It Work?</title>
+<description>A two-voice conversation on how the Allies tried to remove Nazism from Germany, and whether it succeeded.</description>
+<enclosure url="https://raw.githubusercontent.com/jasonpicheo91/Claude-Generated-History-Lessons/main/episodes/denazification.mp3" length="10743710" type="audio/mpeg"/>
+<guid isPermaLink="false">denazification</guid>
+<pubDate>Wed, 30 Dec 2026 23:34:55 GMT</pubDate>
+<itunes:duration>1342</itunes:duration>
+</item>
+<item>
 <title>Japan After 1945: Occupation and Politics</title>
 <description>A two-voice conversation on the American occupation of Japan and the politics that followed, up to December 2026.</description>
 <enclosure url="https://raw.githubusercontent.com/jasonpicheo91/Claude-Generated-History-Lessons/main/episodes/japan.mp3" length="11610769" type="audio/mpeg"/>
